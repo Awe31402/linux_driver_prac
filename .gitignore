@@ -1,0 +1,14 @@
+*_toolchain.sh
+.git
+*.ko
+*.mod
+*.mod.o
+*.order
+Module.symvers
+.*.ko
+.*.mod
+.*.mod.o
+.*.order
+Module.symvers
+
+*.md
